@@ -1,40 +1,4 @@
-# Web3 & Smart Contract Guardian - Requirements
-# Core Streamlit and Web3 libraries
 streamlit
-web3
-eth-account
-eth-utils
-
-# Security Analysis Tools
-slither-analyzer
-mythrilmythril>=0.24.0
-manticore
-
-# Cryptography and Key Management
-cryptography
-pycryptodome
-ecdsa
-
-# Data Processing and Analytics
-pandas
 numpy
-scikit-learn
-
-# Elasticsearch Integration
-elasticsearch
-
-# Visualization
+pandas
 plotly
-matplotlib
-
-# Blockchain Utilities
-py-solc-x
-vyper
-
-# HTTP and Async Support
-aiohttp
-requests
-
-# Utility Libraries
-python-dotenv
-jsonschema
